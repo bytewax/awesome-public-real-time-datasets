@@ -35,6 +35,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [Adanos](https://adanos.org/) - Near-real-time stock and crypto sentiment from Reddit, X, financial news, and Polymarket via REST, with a free API tier.
  - [SiftingIO](https://sifting.io/docs) - Real-time market data for US stocks, forex, commodities, and crypto over REST and WebSocket, plus historical OHLCV over REST. Free API-key plan available; usage limits apply.
  - [xAxios Market Stream](https://xaxios.com/docs/stream) - Free public WebSocket with live token prices, market caps, trades, new token launches and graduations on Solana and Robinhood Chain. No API key required.
+ - [Can I Bet In?](https://canibetin.com/data/prices.json) - Live JSON snapshot of Kalshi, Polymarket and PredictIt prices for matched event contracts, refreshed about every minute. No API key.
 
 ### Transportation
  - [ADSBiq](https://adsbiq.com/api/other/websocket?utm_source=awesome-realtime-datasets&utm_medium=directory&utm_campaign=developer_ecosystem&utm_content=websocket) - Community-powered real-time aircraft positions over WebSocket. Sends an initial snapshot followed by sequence-numbered deltas, with optional geographic subscriptions; free access requires no API key.

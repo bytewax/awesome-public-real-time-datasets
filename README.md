@@ -54,6 +54,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [Transport for NSW API](https://api.nsw.gov.au/ProductCatalogue?apiCategoryId=2) - Real‑time public transport data (buses, trains, ferries) available for New South Wales, Australia
  - [Ireland National Transport Authority](https://developer.nationaltransport.ie/api-details#api=gtfsr&operation=gtfsr-v2) -  Real-time update stream for services provided by Dublin Bus, Bus Éireann, and Go-Ahead Ireland.
  - [LiveTrafficCam](https://bzsasson.github.io/traffic-camera-sources/api.html) - Live US state DOT traffic camera data as JSON: cameras by state or mountain pass with verified live status from rolling HTTP checks, plus measured per-state camera uptime. No auth.
+ - [Digitraffic Marine](https://www.digitraffic.fi/en/marine-traffic/) - Finnish port calls, harbor schedules and vessel locations from Fintraffic Digitraffic marine open data, over REST and MQTT/WebSocket. CC BY 4.0.
 
 ### Information
 - [Wikimedia SSE](https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams) Event Stream of recent changes to the wikimedia foundation pages.
@@ -80,6 +81,8 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [LottoLens PH PCSO Draw Results](https://lottolensph.com/api/draws/latest) - Free, no-key JSON feed of independently compiled Philippine PCSO draw results, refreshed after scheduled draws are source-verified. Poll over HTTP; records include draw date, draw time, and source URL.
 - [Noozra News API](https://noozra.com/api) - Headlines and the publisher's own RSS descriptions from 70+ free-to-read news sites, grouped into stories, with no added delay. Every article links to its publisher. Free key: 100 requests a day for personal and non-commercial use.
 - [GeoCables](https://geocables.com/developers) - Internet outage status by country, submarine cable incidents and city-to-city latency from an independent probe network. Free JSON API over HTTP, no key, CORS enabled, CC BY 4.0. Poll `/api/v1/status` and `/api/v1/incidents`, or follow the incidents RSS feed.
+- [Fingrid Open Data](https://data.fingrid.fi/en/) - Measured and forecast open data for the Finnish electricity market and power system over a free REST API (API key required). CC BY 4.0.
+- [FMI Open Data](https://en.ilmatieteenlaitos.fi/open-data) - Finnish Meteorological Institute weather warnings and weather, sea and air-quality observations, free in machine-readable form. CC BY 4.0.
 
 ### Health
 - [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Live public biological-age competition dataset with athlete profiles, biomarker records, proof links, placements, and crowd-age fields. Free JSON over HTTP; no API key required.
@@ -151,7 +154,6 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [AIS Data](https://spire.com/developers/) Maritime, Aviation and weather data available via Spire.
 - [FlightAware Firehose](https://www.flightaware.com/commercial/firehose/) - Real-time data feed of global aircraft ADS-B positions and flight status.
 - [Spire Data Services](https://documentation.spire.com) - Global maritime vessel tracking, combining Satellite automatic identification systems (AIS), Terrestrial AIS, and Dynamic AIS.
-- [Finnish Port Calls & Congestion](https://apify.com/itulo/digitraffic-port-calls-marine) - Vessel arrivals, departures, berth ETA/ETD and per-port congestion summaries for Finnish ports, polled from Fintraffic Digitraffic marine open data (CC BY 4.0). Pay-per-event Apify Actor (Apify free credits apply); the raw API is free at digitraffic.fi.
 
 ### Information
 - [PurpleAir Air Quality Data](https://community.purpleair.com/t/new-api-dashboard/3981) - Developer API for accessing purple air sensor data.

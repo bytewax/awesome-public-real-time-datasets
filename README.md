@@ -33,6 +33,11 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [0xArchive](https://www.0xarchive.io/) - Real-time Hyperliquid and Lighter market data via REST and WebSocket, with historical data also available. Permanent no-card free tier.
  - [Eulerpool](https://eulerpool.com/developers/streaming) - Streaming stock quotes (trades, NBBO, 1-second bars, L2) over WebSocket `wss://stream.eulerpool.com/v1/subscribe` and SSE, plus a REST API for fundamentals, ETFs, macro, crypto and FX. Free keys receive delayed 1-second aggregates; paid keys get live ticks.
  - [Adanos](https://adanos.org/) - Near-real-time stock and crypto sentiment from Reddit, X, financial news, and Polymarket via REST, with a free API tier.
+ - [SiftingIO](https://sifting.io/docs) - Real-time market data for US stocks, forex, commodities, and crypto over REST and WebSocket, plus historical OHLCV over REST. Free API-key plan available; usage limits apply.
+ - [xAxios Market Stream](https://xaxios.com/docs/stream) - Free public WebSocket with live token prices, market caps, trades, new token launches and graduations on Solana and Robinhood Chain. No API key required.
+ - [Can I Bet In?](https://canibetin.com/data/prices.json) - Live JSON snapshot of Kalshi, Polymarket and PredictIt prices for matched event contracts, refreshed about every minute. No API key.
+ - [roic.ai](https://www.roic.ai/) - Financial statements, 90+ pre-calculated ratios (ROIC, ROE, margins) and earnings call transcripts for 68k+ companies on 70+ exchanges via REST (JSON or TSV) and MCP. Fundamentals update as companies report and transcripts are added after each call; prices are end-of-day, not streaming. Free tier: 5 requests/minute, 2 years of history, no credit card.
+ - [SEC EDGAR Filings 10-K and 8-K MCP](https://github.com/theluckystrike/sec-edgar-filings-10k-8k-mcp) - Free remote Model Context Protocol (MCP) server exposing live U.S. SEC EDGAR filings (10-K, 10-Q, 8-K), Form 4 insider transactions, and XBRL financials with no API key required. Hosted Streamable HTTP endpoint at `https://sec-edgar-filings-10k-8k-mcp.lipmichal.workers.dev/mcp`.
 
 ### Transportation
  - [ADSBiq](https://adsbiq.com/api/other/websocket?utm_source=awesome-realtime-datasets&utm_medium=directory&utm_campaign=developer_ecosystem&utm_content=websocket) - Community-powered real-time aircraft positions over WebSocket. Sends an initial snapshot followed by sequence-numbered deltas, with optional geographic subscriptions; free access requires no API key.
@@ -70,8 +75,11 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [New York Times Newswire API](https://developer.nytimes.com/docs/timeswire-product/1/overview) - The Times Newswire API provides an up-to-the-minute stream of articles published on NYTimes.com.
 - [GDELT 2.0 Event Database](https://blog.gdeltproject.org/gdelt-2-0-our-global-world-in-realtime/) - Collection of all events happening everywhere in the world, with emotional valence estimation, realtime translations.
 - [Jobven](https://jobven.com/docs/getting-started) - Job postings read directly from employer career pages and applicant tracking systems, with webhook events when a role opens, changes or closes. Free tier of 300 jobs a month, and one sample endpoint needs no key.
+- [openradar](https://openradar.fun) - Open feed of job vacancies and freelance orders aggregated from boards, RSS, Telegram channels and ATS career pages; a public REST API with no key (guests see leads with a 12 h delay), RSS for any query, delta sync, webhooks, and an MCP server at https://openradar.fun/mcp. Market research layer open under CC BY 4.0.
 - [CrustAPI](https://crustapi.com) - Live Google News, web search and Maps results as structured JSON, fetched on every request. Free tier of 3,000 credits per month, no credit card.
 - [LottoLens PH PCSO Draw Results](https://lottolensph.com/api/draws/latest) - Free, no-key JSON feed of independently compiled Philippine PCSO draw results, refreshed after scheduled draws are source-verified. Poll over HTTP; records include draw date, draw time, and source URL.
+- [Noozra News API](https://noozra.com/api) - Headlines and the publisher's own RSS descriptions from 70+ free-to-read news sites, grouped into stories, with no added delay. Every article links to its publisher. Free key: 100 requests a day for personal and non-commercial use.
+- [GeoCables](https://geocables.com/developers) - Internet outage status by country, submarine cable incidents and city-to-city latency from an independent probe network. Free JSON API over HTTP, no key, CORS enabled, CC BY 4.0. Poll `/api/v1/status` and `/api/v1/incidents`, or follow the incidents RSS feed.
 
 ### Health
 - [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Live public biological-age competition dataset with athlete profiles, biomarker records, proof links, placements, and crowd-age fields. Free JSON over HTTP; no API key required.
@@ -90,6 +98,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Open Threat Exchange (OTX)](https://otx.alienvault.com/api) - Community-driven threat intelligence platform that streams real-time data on malicious IPs, domains, and URL through the OTX DirectConnect API.
 - [Shodan Streaming API](https://developer.shodan.io/api/stream) - Real-time feed of devices/banners discovered on the internet. Free tier available.
 - [GreyNoise Community API](https://docs.greynoise.io/reference/community-api) - Free IP intelligence lookups for identifying mass scanners and background noise on the internet.
+- [Proxmint Free Proxy List](https://proxmint.com/free-proxies) - Open HTTP, HTTPS, SOCKS4 and SOCKS5 proxies, each re-tested every 30 minutes with a real request through it; dead entries are dropped. JSON and plain-text API (`https://proxmint.com/api/free-proxies?protocol=socks5&format=txt`) with country, protocol and anonymity filters, CORS open, no key, 60 requests/min. Mirrored as txt and JSON in [proxmint/free-proxy-list](https://github.com/proxmint/free-proxy-list), auto-committed each run. CC BY 4.0.
 
 ### Development & Testing
 - [Lenses Datagen](https://github.com/lensesio/datagen) - Open-source (Apache 2.0) synthetic streaming data generator by Lenses.io. Publishes to Kafka, Pulsar, or any target system. Ships with rich built-in datasets including sea vessel position reports (AIS), NYC taxi trips, telecom Italia network data, IoT device temperature readings, and more.
@@ -99,6 +108,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 
 ### AI/ML
 - [AI Detector Arena](https://aidetectarena.com) - Live leaderboard and benchmark dataset for evaluating AI-generated image detectors. Real-time rankings updated as new detectors are evaluated against 2,038 images across 17 AI generators. Data accessible via HTTP API. [[DOI]](https://doi.org/10.5281/zenodo.18620634)
+- [Upcurrent](https://upcurrent.dev/data.html) - Fastest-rising AI repos, models and papers from 17 sources (GitHub, Hugging Face, arXiv, Hacker News and more), refreshed every 30 minutes. Free JSON over HTTP, no key, CORS on, CC BY 4.0.
 
 ### Sports
 - [World Cup 2026 Tour](https://ay-worldcup2026.zeabur.app/developers) - Free HTTP API for current 2026 World Cup match-day fixtures, next-match polling, RSS, and calendar feeds. No API key required.
@@ -152,10 +162,11 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Reuters News API](https://reutersagency.com/content-delivery-platforms/api-integrations/) - Low latency news feed from Reuters
 - [webz.io](https://webz.io/solutions/media-monitoring) - webz.io provides API with real-time information from thousands of news sites, blogs, and discussion forums.
 - [Mediastack](https://mediastack.com) - JSON API delivering worldwide news, headlines and blog articles in real-time 
-- [Finnish Grid & Reserve Signals](https://apify.com/itulo/fingrid-grid-signals) - Near-real-time Fingrid frequency, reserve-market prices, wind/solar forecasts and CO2 intensity from Fingrid open data (CC BY 4.0; needs a free Fingrid API key). Poll-based, pay-per-event Apify Actor (Apify free credits apply).
-- [Finland Weather Warnings & Baltic Marine Alerts](https://apify.com/itulo/fmi-weather-warnings-alerts) - FMI severe-weather, storm, wave and sea-level warnings (CAP) plus live station observations from FMI open data (CC BY 4.0). Poll-based, pay-per-event Apify Actor (Apify free credits apply).
+- [JobsPipe](https://docs.jobspipe.dev) - Jobs-data API with 15.6M live postings from 30+ sources in one normalized schema, plus webhooks for created and closed jobs and a hosted OAuth MCP. Free plan is 1,000 one-time credits; paid plans start at $19.60/month.
+- [1322](https://1322.io/docs) - Real-time posts from the accounts you choose on X (Twitter), Truth Social, Instagram, YouTube, TikTok, Binance Square, FOMO and 15+ news outlets, as JSON over a separate WebSocket feed for each source, with REST management and signed webhooks. A one-day evaluation is available on request, reviewed by the team, no card.
 
 
 ### Sports
 - [Sports Livescores](https://www.thesportsdb.com/docs_pricing) - Developer API of TheSportsDB that gives you access to livescores
 - [Sportradar Sports Data](https://sportradar.com/media-tech/data-content/sports-data-api/) - Global live data of 80 sports, 500 sport leagues and 750k events a year (free 30 day trial available)
+- [Sports Odds API (Kambi sportsbooks)](https://apify.com/publicrecords/sports-odds-api) - Live odds from Kambi-powered sportsbooks (BetRivers, Unibet, Paf, Svenska Spel, ATG and more) via REST API or MCP, with every book's price and the best price per outcome; requires an Apify account

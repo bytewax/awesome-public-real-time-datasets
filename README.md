@@ -131,6 +131,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Bluesky](https://docs.bsky.app/docs/advanced-guides/firehose) - Firehose is an authenticated stream of events on the protocol that underlies Bluesky, enabling efficient syncing of user updates via a WebSocket connection.
 - [SpaceX API](https://github.com/r-spacex/SpaceX-API) - Open-source REST API for SpaceX launches, rockets, capsules, landing pads.
 - [OpenF1](https://openf1.org/) - Free and open-source API for real-time and historical Formula 1 data, including telemetry, lap timings, race control messages,  weather, pit stops, team radio, and standings
+- [Tivrin Live Global Job & Stated-Salary Feeds](https://tivrin.com/feeds/rss/global.json) - Continuously refreshed JSON Feed (`/feeds/rss/[topic].json`) and read-only public MCP endpoint (`https://tivrin.com/mcp/public`) covering 600,000+ verified global roles across 33,000+ employers, paired with weekly CC-BY-4.0 stated-salary CSV/JSON snapshots at [global-salary-benchmarks-2026](https://github.com/Tivrin/global-salary-benchmarks-2026). No key required.
 
 ## Paid
 

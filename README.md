@@ -56,6 +56,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [LiveTrafficCam](https://bzsasson.github.io/traffic-camera-sources/api.html) - Live US state DOT traffic camera data as JSON: cameras by state or mountain pass with verified live status from rolling HTTP checks, plus measured per-state camera uptime. No auth.
 
 ### Information
+- [BestPrintOnDemand](https://bestprintondemand.co/data) - Live US and EU print-on-demand supplier base costs, shipping rates, landed costs, hourly price-change feed, and 2026 holiday order cutoffs across Printify, Printful, Gelato, CustomCat, Tapstitch, Gooten, and SPOD via free public JSON REST API and remote MCP server.
 - [Wikimedia SSE](https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams) Event Stream of recent changes to the wikimedia foundation pages.
 - [Seismic Data](https://www.seismicportal.eu/realtime.html) Seismic Portal provides a websocket interface to real-time seismic events.
 - [Open Weather API](https://openweathermap.org/api) - Current weather data available free at rate of 1 request per ~90 seconds (only first 1000 API calls per day are free).

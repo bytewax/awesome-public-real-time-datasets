@@ -89,6 +89,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 ### IoT
 - [ThingSpeak IoT Public Channels](https://thingspeak.com/channels/public) - Crowdsourced IoT channels of users publishing various IoT sensor data in real-time. Accessible via REST API or MQTT API.
 - [Sensor.Community](https://sensor.community/en/) - 15,000+ air quality sensors worldwide, REST API.
+- [EU C&I BESS Grid Compliance API](https://eu-bess-grid-mcp.srchesterjohn.workers.dev/docs) - Public read-only REST, OpenAPI 3.0.3, and Streamable HTTP MCP endpoints for European commercial battery storage grid rules (DE/AT/CH/DK), EU CN 2026/ADR codes, and OEM compatibility matrices (CORS *, no API key required).
 
 ### Cybersecurity
 - [Certstream](https://certstream.calidog.io) - Certstream provides a publicly accessible real‐time feed of certificate transparency logs, delivering live updates on SSL/TLS certificate issuance as it occurs.

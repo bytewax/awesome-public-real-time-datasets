@@ -9,6 +9,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 ## Free
 
 ### Finance/Crypto
+ - [AssetFeed MCP](https://assetfeed.com/mcp?utm_source=bytewax-awesome-public-real-time-datasets&utm_medium=listing) - Remote MCP server with read-only tools for mention counts, sentiment, post links and extracted events such as listings and lawsuits for crypto, stocks, ETFs, forex and commodities. Free accounts get 100 credits a month.
  - [Coinbase Market Data](https://docs.cloud.coinbase.com/exchange/docs/websocket-overview) - Coinbase websocket to market data including level 2 orderbook data.
  - [Blockchain transactions](https://www.blockchain.com/api/api_websocket) - Provides real-time notifications about new transactions and blocks.
  - [Yahoo Finance](https://finance.yahoo.com/quote/%5EGSPC?p=%5EGSPC)`wss://streamer.finance.yahoo.com/` - This is not advertised in developer documentation, but discoverable as the websocket is used to update their website.

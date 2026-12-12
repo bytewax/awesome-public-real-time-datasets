@@ -80,6 +80,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [LottoLens PH PCSO Draw Results](https://lottolensph.com/api/draws/latest) - Free, no-key JSON feed of independently compiled Philippine PCSO draw results, refreshed after scheduled draws are source-verified. Poll over HTTP; records include draw date, draw time, and source URL.
 - [Noozra News API](https://noozra.com/api) - Headlines and the publisher's own RSS descriptions from 70+ free-to-read news sites, grouped into stories, with no added delay. Every article links to its publisher. Free key: 100 requests a day for personal and non-commercial use.
 - [GeoCables](https://geocables.com/developers) - Internet outage status by country, submarine cable incidents and city-to-city latency from an independent probe network. Free JSON API over HTTP, no key, CORS enabled, CC BY 4.0. Poll `/api/v1/status` and `/api/v1/incidents`, or follow the incidents RSS feed.
+- [urgent.news](https://urgent.news/api) - Free, no-key JSON and RSS feeds of news stories clustered across hundreds of outlets, with outlet and country counts and the outlet that filed first. Poll over HTTP; CORS enabled. Also a keyless MCP server.
 
 ### Health
 - [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Live public biological-age competition dataset with athlete profiles, biomarker records, proof links, placements, and crowd-age fields. Free JSON over HTTP; no API key required.

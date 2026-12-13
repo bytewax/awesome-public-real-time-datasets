@@ -54,6 +54,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [Transport for NSW API](https://api.nsw.gov.au/ProductCatalogue?apiCategoryId=2) - Real‑time public transport data (buses, trains, ferries) available for New South Wales, Australia
  - [Ireland National Transport Authority](https://developer.nationaltransport.ie/api-details#api=gtfsr&operation=gtfsr-v2) -  Real-time update stream for services provided by Dublin Bus, Bus Éireann, and Go-Ahead Ireland.
  - [LiveTrafficCam](https://bzsasson.github.io/traffic-camera-sources/api.html) - Live US state DOT traffic camera data as JSON: cameras by state or mountain pass with verified live status from rolling HTTP checks, plus measured per-state camera uptime. No auth.
+ - [EVLease.net EV Lease & Charger Pricing API](https://evlease.net/developers) - Free no-auth JSON REST API (CORS-open) and remote MCP endpoint serving live electric vehicle lease, UK 4% BiK salary sacrifice, EV auto loan, and home Level 2 charger prices across 14 Western markets, plus each country's EV tax rules.
 
 ### Information
 - [Wikimedia SSE](https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams) Event Stream of recent changes to the wikimedia foundation pages.

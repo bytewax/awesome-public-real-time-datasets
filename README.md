@@ -25,7 +25,6 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [FinancialData.Net](https://financialdata.net/documentation) - Stock market data, financial statements, insider and institutional trading data, sustainability data, earnings releases, and much more.
  - [CoinPaprika](https://api.coinpaprika.com) - Cryptocurrency market data API with real-time prices, OHLCV, and tickers for 12,000+ coins. Free tier, no API key required.
  - [Numbers.sg](https://numbers.sg/developers/) - Singapore SORA, T-bill auction results, Savings Bond rates, COE bidding results and SGD exchange rates, updated as each agency publishes (COE within minutes of the result), with an Atom/JSON change feed (`https://numbers.sg/api/v1/changes.atom`). Free, no API key, CC BY 4.0.
- - [DexPaprika](https://api.dexpaprika.com) - DEX data API with pool data, token prices, OHLCV, trade history, and SSE streaming across 36 chains. Free tier, no signup to start, data delayed up to 15s.
  - [DexPaprika](https://api.dexpaprika.com) - DEX data API with pool data, token prices, OHLCV, trade history, and SSE streaming across 30+ chains. Free tier with no signup to start and delayed data, real-time on paid plans.
  - [Pyth Network](https://docs.pyth.network/) - Delivers financial market data across every asset class through one API.
  - [Sharpe](https://www.sharpe.ai/docs/free-api) - Real-time crypto market data API covering funding, derivatives, arbitrage, narratives, listings, and news.
@@ -63,7 +62,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [Transport for NSW API](https://api.nsw.gov.au/ProductCatalogue?apiCategoryId=2) - Real‑time public transport data (buses, trains, ferries) available for New South Wales, Australia
  - [Ireland National Transport Authority](https://developer.nationaltransport.ie/api-details#api=gtfsr&operation=gtfsr-v2) -  Real-time update stream for services provided by Dublin Bus, Bus Éireann, and Go-Ahead Ireland.
  - [LiveTrafficCam](https://bzsasson.github.io/traffic-camera-sources/api.html) - Live US state DOT traffic camera data as JSON: cameras by state or mountain pass with verified live status from rolling HTTP checks, plus measured per-state camera uptime. No auth.
-- [Digitraffic Marine](https://www.digitraffic.fi/en/marine-traffic/) - Finnish port calls, harbor schedules and vessel locations from Fintraffic Digitraffic marine open data, over REST and MQTT/WebSocket. CC BY 4.0.
+ - [Digitraffic Marine](https://www.digitraffic.fi/en/marine-traffic/) - Finnish port calls, harbor schedules and vessel locations from Fintraffic Digitraffic marine open data, over REST and MQTT/WebSocket. CC BY 4.0.
  - [EVLease.net EV Lease & Charger Pricing API](https://evlease.net/developers) - Free no-auth JSON REST API (CORS-open) and remote MCP endpoint serving live electric vehicle lease, UK 4% BiK salary sacrifice, EV auto loan, and home Level 2 charger prices across 14 Western markets, plus each country's EV tax rules.
 
 ### Information

@@ -25,6 +25,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [CoinPaprika](https://api.coinpaprika.com) - Cryptocurrency market data API with real-time prices, OHLCV, and tickers for 12,000+ coins. Free tier, no API key required.
  - [Numbers.sg](https://numbers.sg/developers/) - Singapore SORA, T-bill auction results, Savings Bond rates, COE bidding results and SGD exchange rates, updated as each agency publishes (COE within minutes of the result), with an Atom/JSON change feed (`https://numbers.sg/api/v1/changes.atom`). Free, no API key, CC BY 4.0.
  - [DexPaprika](https://api.dexpaprika.com) - DEX data API with pool data, token prices, OHLCV, trade history, and SSE streaming across 36 chains. Free tier, no signup to start, data delayed up to 15s.
+ - [DexPaprika](https://api.dexpaprika.com) - DEX data API with pool data, token prices, OHLCV, trade history, and SSE streaming across 30+ chains. Free tier with no signup to start and delayed data, real-time on paid plans.
  - [Pyth Network](https://docs.pyth.network/) - Delivers financial market data across every asset class through one API.
  - [Sharpe](https://www.sharpe.ai/docs/free-api) - Real-time crypto market data API covering funding, derivatives, arbitrage, narratives, listings, and news.
  - [Agent Gateway](https://agent-gateway-kappa.vercel.app/prices) - Free REST API for real-time prices of 500+ crypto tokens via Hyperliquid. No API key required. Poll `GET /prices` for live market data.

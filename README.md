@@ -88,6 +88,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [GeoCables](https://geocables.com/developers) - Internet outage status by country, submarine cable incidents and city-to-city latency from an independent probe network. Free JSON API over HTTP, no key, CORS enabled, CC BY 4.0. Poll `/api/v1/status` and `/api/v1/incidents`, or follow the incidents RSS feed.
 - [Fingrid Open Data](https://data.fingrid.fi/en/) - Measured and forecast open data for the Finnish electricity market and power system over a free REST API (API key required). CC BY 4.0.
 - [FMI Open Data](https://en.ilmatieteenlaitos.fi/open-data) - Finnish Meteorological Institute weather warnings and weather, sea and air-quality observations, free in machine-readable form. CC BY 4.0.
+- [Hirebase](https://www.hirebase.org/docs) - Job data API with 7M+ live postings collected from 1.2M+ employers' career pages and 80+ ATSs; new jobs typically appear within 1-2 hours and closed ones are removed hourly. Webhooks, bulk exports and a hosted MCP server. Free plan; paid plans from $99/month.
 
 ### Health
 - [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Live public biological-age competition dataset with athlete profiles, biomarker records, proof links, placements, and crowd-age fields. Free JSON over HTTP; no API key required.

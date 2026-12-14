@@ -92,6 +92,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Fingrid Open Data](https://data.fingrid.fi/en/) - Measured and forecast open data for the Finnish electricity market and power system over a free REST API (API key required). CC BY 4.0.
 - [FMI Open Data](https://en.ilmatieteenlaitos.fi/open-data) - Finnish Meteorological Institute weather warnings and weather, sea and air-quality observations, free in machine-readable form. CC BY 4.0.
 - [Hirebase](https://www.hirebase.org/docs) - Job data API with 7M+ live postings collected from 1.2M+ employers' career pages and 80+ ATSs; new jobs typically appear within 1-2 hours and closed ones are removed hourly. Webhooks, bulk exports and a hosted MCP server. Free plan; paid plans from $99/month.
+- [GlobalVisions Agent Data APIs](https://globalvisions.it/agent-data/) - Normalized JSON REST feeds over HTTP covering 10 live public sources: EU TED tenders, US SEC EDGAR filings, US Federal Register rules, openFDA recalls, NIH ClinicalTrials.gov, OSV CVEs, USGS seismic / NASA EONET hazards, ECB/Treasury macro, DeFiLlama, and Polymarket spreads. Free no-key `/v1/preview` endpoints with CORS enabled; paid keys for higher limits and an MIT Python [MCP server](https://github.com/lrnzsp/globalvisions-agent-data-mcp).
 
 ### Health
 - [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Live public biological-age competition dataset with athlete profiles, biomarker records, proof links, placements, and crowd-age fields. Free JSON over HTTP; no API key required.

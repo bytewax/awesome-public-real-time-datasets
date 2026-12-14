@@ -68,6 +68,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 ### Information
 - [BestPrintOnDemand](https://bestprintondemand.co/data) - Live US and EU print-on-demand supplier base costs, shipping rates, landed costs, hourly price-change feed, and 2026 holiday order cutoffs across Printify, Printful, Gelato, CustomCat, Tapstitch, Gooten, and SPOD via free public JSON REST API and remote MCP server.
 - [Wikimedia SSE](https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams) Event Stream of recent changes to the wikimedia foundation pages.
+- [twtData X Trends](https://twtdata.com/twitter-trends/) - X (Twitter) trending topics by country and city on web pages (worldwide and the biggest countries about hourly, the rest daily), with a dated page per day: the past week free with no API key or sign-up, older days by subscription.
 - [Seismic Data](https://www.seismicportal.eu/realtime.html) Seismic Portal provides a websocket interface to real-time seismic events.
 - [Open Weather API](https://openweathermap.org/api) - Current weather data available free at rate of 1 request per ~90 seconds (only first 1000 API calls per day are free).
 - [Clima Cell](https://docs.tomorrow.io/reference/realtime-weather) - Real-time weather data in a free or paid API.

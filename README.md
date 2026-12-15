@@ -166,6 +166,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Bitdefender Threat Intelligence Feeds](https://www.bitdefender.com/en-us/oem/threat-intelligence-feeds-services) - A comprehensive suite of real-time, curated threat data streams that deliver actionable insights on malicious domains, IP addresses, URLs, file hashes, and vulnerabilities.
 - [ANY.RUN Threat Intelligence Feeds](https://any.run/cybersecurity-blog/threat-intelligence-feeds/) – Near real-time feeds generated from interactive malware sandbox sessions, providing deep insights into malware behaviors and associated indicators of compromise (IoCs).
 - [Deepinfo Data Feeds](https://docs.deepinfo.com/docs/getting-started) – Real-time updates on domain registrations, subdomain discoveries, and DNS changes accesible via REST-based web services.
+- [NetAPI Domain Datasets](https://netapi.com/datasets-all-domains/) - Daily CSV datasets of all active domains and of the domains registered in the last 24 hours in 1,400+ TLDs, with nameservers, IP, registrar and WHOIS dates, plus daily lists of the domains deleted in the last 24 hours.
 
 ### Transportation
 - [AIS Data](https://spire.com/developers/) Maritime, Aviation and weather data available via Spire.

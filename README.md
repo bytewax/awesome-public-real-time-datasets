@@ -97,6 +97,8 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [GlobalVisions Agent Data APIs](https://globalvisions.it/agent-data/) - Normalized JSON REST feeds over HTTP covering 10 live public sources: EU TED tenders, US SEC EDGAR filings, US Federal Register rules, openFDA recalls, NIH ClinicalTrials.gov, OSV CVEs, USGS seismic / NASA EONET hazards, ECB/Treasury macro, DeFiLlama, and Polymarket spreads. Free no-key `/v1/preview` endpoints with CORS enabled; paid keys for higher limits and an MIT Python [MCP server](https://github.com/lrnzsp/globalvisions-agent-data-mcp).
 - [urgent.news](https://urgent.news/api) - Free, no-key JSON and RSS feeds of news stories clustered across hundreds of outlets, with outlet and country counts and the outlet that filed first. Poll over HTTP; CORS enabled. Also a keyless MCP server.
 
+- [US Federal Contracts & GovCon Recompete Radar](https://github.com/webinstudio-plugins/webin-mcp-starter-kits/tree/main/govcon-recompete-radar#readme) - Federal prime contracts, expiring recompete pipelines, and agency budgets from USASpending.gov, plus Federal Register rules, via free no-key REST preview endpoints and a hosted MCP server.
+
 ### Health
 - [Longevity World Cup](https://longevityworldcup.com/api/data/athletes) - Live public biological-age competition dataset with athlete profiles, biomarker records, proof links, placements, and crowd-age fields. Free JSON over HTTP; no API key required.
 - [Urgences Québec](https://sante.handled.tools/api) - Live stretcher occupancy and waiting-room counts for every emergency room in Quebec, refreshed from the ministry feed every 15 minutes. JSON over HTTP with no API key needed, and there's an hourly history endpoint per hospital back to August 2026.

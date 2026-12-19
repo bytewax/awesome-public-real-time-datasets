@@ -64,6 +64,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [LiveTrafficCam](https://bzsasson.github.io/traffic-camera-sources/api.html) - Live US state DOT traffic camera data as JSON: cameras by state or mountain pass with verified live status from rolling HTTP checks, plus measured per-state camera uptime. No auth.
  - [Digitraffic Marine](https://www.digitraffic.fi/en/marine-traffic/) - Finnish port calls, harbor schedules and vessel locations from Fintraffic Digitraffic marine open data, over REST and MQTT/WebSocket. CC BY 4.0.
  - [EVLease.net EV Lease & Charger Pricing API](https://evlease.net/developers) - Free no-auth JSON REST API (CORS-open) and remote MCP endpoint serving live electric vehicle lease, UK 4% BiK salary sacrifice, EV auto loan, and home Level 2 charger prices across 14 Western markets, plus each country's EV tax rules.
+- [DOT Verdict](https://dotverdict.com/docs) - Free no-auth JSON REST API and remote MCP endpoint indexing US FMCSA USDOT/MC carrier safety, authority status, out-of-service records, OSHA establishment inspections, and USCG vessel certificates of documentation.
 
 ### Information
 - [BestPrintOnDemand](https://bestprintondemand.co/data) - Live US and EU print-on-demand supplier base costs, shipping rates, landed costs, hourly price-change feed, and 2026 holiday order cutoffs across Printify, Printful, Gelato, CustomCat, Tapstitch, Gooten, and SPOD via free public JSON REST API and remote MCP server.

@@ -66,6 +66,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
  - [EVLease.net EV Lease & Charger Pricing API](https://evlease.net/developers) - Free no-auth JSON REST API (CORS-open) and remote MCP endpoint serving live electric vehicle lease, UK 4% BiK salary sacrifice, EV auto loan, and home Level 2 charger prices across 14 Western markets, plus each country's EV tax rules.
 
 ### Information
+ - [beBee Jobs & Salaries](https://bebee.com/ai-apps) - Free read-only remote MCP server (`https://bebee.com/mcp`), OpenAPI 3.1 (`https://bebee.com/api/ai/openapi.json`), and CC BY 4.0 datasets (`https://bebee.com/api/ai/datasets/index.json`) covering live salary benchmarks, city purchasing power, skill premiums, job search, and local pros across 99 countries. No API key required.
 - [BestPrintOnDemand](https://bestprintondemand.co/data) - Live US and EU print-on-demand supplier base costs, shipping rates, landed costs, hourly price-change feed, and 2026 holiday order cutoffs across Printify, Printful, Gelato, CustomCat, Tapstitch, Gooten, and SPOD via free public JSON REST API and remote MCP server.
 - [Wikimedia SSE](https://wikitech.wikimedia.org/wiki/Event_Platform/EventStreams) Event Stream of recent changes to the wikimedia foundation pages.
 - [Seismic Data](https://www.seismicportal.eu/realtime.html) Seismic Portal provides a websocket interface to real-time seismic events.

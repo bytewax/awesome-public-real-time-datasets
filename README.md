@@ -171,6 +171,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [AIS Data](https://spire.com/developers/) Maritime, Aviation and weather data available via Spire.
 - [FlightAware Firehose](https://www.flightaware.com/commercial/firehose/) - Real-time data feed of global aircraft ADS-B positions and flight status.
 - [Spire Data Services](https://documentation.spire.com) - Global maritime vessel tracking, combining Satellite automatic identification systems (AIS), Terrestrial AIS, and Dynamic AIS.
+- [Gangway AIS](https://gangwayais.com/docs/) - Live AIS vessel messages and positions over WebSocket or Server-Sent Events, filtered by area or MMSI, with a REST API for vessels, port calls and waiting times at anchor. Access by agreement.
 
 ### Information
 - [PurpleAir Air Quality Data](https://community.purpleair.com/t/new-api-dashboard/3981) - Developer API for accessing purple air sensor data.

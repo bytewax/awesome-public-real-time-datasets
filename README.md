@@ -183,6 +183,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Mediastack](https://mediastack.com) - JSON API delivering worldwide news, headlines and blog articles in real-time 
 - [JobsPipe](https://docs.jobspipe.dev) - Jobs-data API with 15.6M live postings from 30+ sources in one normalized schema, plus webhooks for created and closed jobs and a hosted OAuth MCP. Free plan is 1,000 one-time credits; paid plans start at $19.60/month.
 - [1322](https://1322.io/docs) - Real-time posts from the accounts you choose on X (Twitter), Truth Social, Instagram, YouTube, TikTok, Binance Square, FOMO and 15+ news outlets, as JSON over a separate WebSocket feed for each source, with REST management and signed webhooks. A one-day evaluation is available on request, reviewed by the team, no card.
+- [The Jobs API](https://thejobsapi.com/docs/changes) - Ordered change feed of job postings collected mainly from employer career sites and applicant tracking systems in the US, Canada, the UK, Australia and Germany. Poll `GET /v1/changes` for created, updated, expired and excluded events as JSON, seconds behind collection. 14-day free trial, no card; paid plans start at $15/month.
 
 
 ### Sports

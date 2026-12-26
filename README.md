@@ -129,6 +129,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Lantern Works GPU Cloud Prices](https://thelanternworks.com/api/) - Free JSON feeds of GPU cloud rental prices across providers, with price changes and daily history. No API key, CC BY 4.0.
 
 ### Sports
+- [Gold Radar](https://banzhuan-data.pages.dev/en/) - Hourly MMO gold prices across 27 games/variants (OSRS, WoW Token, EVE PLEX, Albion, CS2, PoE divine rates and 16 Chinese titles) via free no-key JSON (`https://banzhuan-data.pages.dev/api/data`) and history CSV. Open dataset CC BY 4.0 at https://github.com/KEithwy1030/gold-radar-data
 - [World Cup 2026 Tour](https://ay-worldcup2026.zeabur.app/developers) - Free HTTP API for current 2026 World Cup match-day fixtures, next-match polling, RSS, and calendar feeds. No API key required.
 - [Live Tennis API](https://livetennisapi.com/) - Live match state for ATP, WTA, Challenger and ITF over REST: sets, games, points, who is serving and tiebreak flag, plus fixtures and results. Free tier requires a key but no card (30 requests/minute, 100/day); the WebSocket push feed is a paid tier. Open studies dataset (CC BY 4.0) at https://livetennisapi.com/open-tennis-data
 - [Lichess TV Feed](https://lichess.org/api#tag/TV) - Live chess games streamed as NDJSON (`https://lichess.org/api/tv/feed`) or SSE, per channel (blitz, bullet, rapid, etc.). No authentication. Full game history available under CC0 at database.lichess.org.

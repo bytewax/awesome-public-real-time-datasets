@@ -150,6 +150,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Bluesky](https://docs.bsky.app/docs/advanced-guides/firehose) - Firehose is an authenticated stream of events on the protocol that underlies Bluesky, enabling efficient syncing of user updates via a WebSocket connection.
 - [SpaceX API](https://github.com/r-spacex/SpaceX-API) - Open-source REST API for SpaceX launches, rockets, capsules, landing pads.
 - [OpenF1](https://openf1.org/) - Free and open-source API for real-time and historical Formula 1 data, including telemetry, lap timings, race control messages,  weather, pit stops, team radio, and standings
+- [Vertical Short Drama Rankings (12 Languages)](https://raw.githubusercontent.com/shortdramacharts/vertical-short-drama-rankings-dataset/main/data/rankings-latest.json) - Open weekly CC BY 4.0 JSON/CSV snapshots covering 613 localized vertical short drama editions across 222 works in 12 languages, paired with hourly UTC chart monitoring on [Short Drama Charts](https://shortdramacharts.com/). Repository & data dictionary: [vertical-short-drama-rankings-dataset](https://github.com/shortdramacharts/vertical-short-drama-rankings-dataset). No API key required.
 
 ## Paid
 

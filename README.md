@@ -127,6 +127,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [AI Detector Arena](https://aidetectarena.com) - Live leaderboard and benchmark dataset for evaluating AI-generated image detectors. Real-time rankings updated as new detectors are evaluated against 2,038 images across 17 AI generators. Data accessible via HTTP API. [[DOI]](https://doi.org/10.5281/zenodo.18620634)
 - [Upcurrent](https://upcurrent.dev/data.html) - Fastest-rising AI repos, models and papers from 17 sources (GitHub, Hugging Face, arXiv, Hacker News and more), refreshed every 30 minutes. Free JSON over HTTP, no key, CORS on, CC BY 4.0.
 - [Lantern Works GPU Cloud Prices](https://thelanternworks.com/api/) - Free JSON feeds of GPU cloud rental prices across providers, with price changes and daily history. No API key, CC BY 4.0.
+- [RunsBy.ai](https://www.runsby.ai/mcp/) - Daily-updated open ledger of 244 tracked AI businesses, verified open-dashboard revenue, and A0-A5 autonomy grades. Free, keyless JSON/CSV feeds (`https://www.runsby.ai/data/benchmarks.json`, CORS enabled) and Streamable HTTP MCP under CC BY 4.0.
 
 ### Sports
 - [World Cup 2026 Tour](https://ay-worldcup2026.zeabur.app/developers) - Free HTTP API for current 2026 World Cup match-day fixtures, next-match polling, RSS, and calendar feeds. No API key required.

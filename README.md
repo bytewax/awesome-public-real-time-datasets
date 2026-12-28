@@ -150,6 +150,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Bluesky](https://docs.bsky.app/docs/advanced-guides/firehose) - Firehose is an authenticated stream of events on the protocol that underlies Bluesky, enabling efficient syncing of user updates via a WebSocket connection.
 - [SpaceX API](https://github.com/r-spacex/SpaceX-API) - Open-source REST API for SpaceX launches, rockets, capsules, landing pads.
 - [OpenF1](https://openf1.org/) - Free and open-source API for real-time and historical Formula 1 data, including telemetry, lap timings, race control messages,  weather, pit stops, team radio, and standings
+- [MealPrepFinder True Cost Index](https://mealprepfinder.com/mcp/) - Continuously refreshed US meal delivery checkout pricing (shipping and mandatory fees included) covering 649 active services across 36 US metros. Free, keyless JSON/CSV feeds (`https://mealprepfinder.com/data/true-cost/index.json`, CORS enabled) and remote MCP under CC BY 4.0.
 
 ## Paid
 

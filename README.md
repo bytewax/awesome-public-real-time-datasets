@@ -183,6 +183,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Mediastack](https://mediastack.com) - JSON API delivering worldwide news, headlines and blog articles in real-time 
 - [JobsPipe](https://docs.jobspipe.dev) - Jobs-data API with 15.6M live postings from 30+ sources in one normalized schema, plus webhooks for created and closed jobs and a hosted OAuth MCP. Free plan is 1,000 one-time credits; paid plans start at $19.60/month.
 - [1322](https://1322.io/docs) - Real-time posts from the accounts you choose on X (Twitter), Truth Social, Instagram, YouTube, TikTok, Binance Square, FOMO and 15+ news outlets, as JSON over a separate WebSocket feed for each source, with REST management and signed webhooks. A one-day evaluation is available on request, reviewed by the team, no card.
+- [Xanguard](https://docs.xanguard.tech) - Sub-second real-time Twitter/X WebSocket stream, REST API, HMAC webhooks, deleted-post recovery, and image OCR with hourly public latency telemetry (199 ms 7-day B2B median at [speed.json](https://xanguard.tech/speed.json)). Paid flat-rate plans from $49/month with 24-hour evaluation keys available.
 
 
 ### Sports

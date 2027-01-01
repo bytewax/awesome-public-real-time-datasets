@@ -138,6 +138,7 @@ The list is separated into Free and Paid and broken into subsections based on lo
 - [Betfair Exchange Stream API](https://developer.betfair.com/exchange-api/) - Push-based stream of betting exchange prices across football, tennis, horse racing and more. Free delayed key for development; requires a Betfair account.
 - [The Odds API](https://the-odds-api.com/) - Live and upcoming odds from multiple bookmakers across many sports via REST. Free tier of 500 requests per month.
 - [ParlayAPI](https://parlay-api.com/try) - JSON moneyline odds by bookmaker, with market update times. The keyless preview returns up to five events per request and allows 60 requests per hour per IP.
+- [OPUAS](https://opuas.kaimoweb.cloud/free-football-api?utm_source=github_bytewax_realtime) - Football (soccer) REST API for live win-probability curves, shot-level xG, pass networks and lineups. Permanent free tier of 1,000 requests/day with no card (7-day evaluation at 5,000/day; Starter $29/month). Match data only, no odds.
 
 ### Other
 - [US National Parks Live Status (Park Atlas)](https://theparkatlas.com/) - Live alerts, entrance fees, reservation requirements, webcams, and conditions for all 474 US National Park System units, aggregated nightly from official federal APIs. Bulk CSV snapshots: [park-atlas-data](https://github.com/kirkwood-justin/park-atlas-data). No key required.
